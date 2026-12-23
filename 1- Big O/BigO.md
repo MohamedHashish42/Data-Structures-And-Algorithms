@@ -45,15 +45,19 @@ Similar to time complexity, space complexity is often expressed asymptotically i
 
 ## **1. Common Big O Complexities**
 
-| Big O | Name | Description |
-|---|---|---|
-| O(1) | Constant | Execution time remains constant. |
-| O(n) | Linear | Execution time grows proportionally to input size. |
-| O(n²) | Quadratic | Execution time grows quadratically. |
-| O(n!) | Factorial | Execution time grows factorially. |
-| O(2ⁿ) | Exponential | Execution time grows very rapidly. |
-| O(log n) | Logarithmic | Execution time grows very slowly. |
-| O(n log n) | Linearithmic | Grows faster than linear but slower than quadratic. |
+
+| Big O      | Name         | Description                                                        |
+| ---------- | ------------ | ------------------------------------------------------------------ |
+| O(1)       | Constant     | Execution time remains constant regardless of input size.          |
+| O(log n)   | Logarithmic  | Execution time grows logarithmically as input size increases.      |
+| O(n)       | Linear       | Execution time grows proportionally to input size.                 |
+| O(n log n) | Linearithmic | Execution time grows faster than linear but slower than quadratic. |
+| O(n²)      | Quadratic    | Execution time grows quadratically with input size.                |
+| O(2ⁿ)      | Exponential  | Execution time grows exponentially with input size.                |
+| O(n!)      | Factorial    | Execution time grows factorially with input size.                  |
+
+
+
 
 
 ```mermaid
@@ -68,7 +72,7 @@ xychart-beta
     line "O(n²) Quadratic" [1, 4, 16, 64, 100]
 ```
 
----
+
 
 ### O(1)	Constant
 
